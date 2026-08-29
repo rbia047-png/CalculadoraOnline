@@ -1,0 +1,1 @@
+Projeto de uma calculadora online desenvolvida para realizar operações matemáticas básicas. O projeto foi criado utilizando HTML, CSS e JavaScript, aplicando conceitos de estruturação, estilização, manipulação de elementos e interatividade para proporcionar uma experiência simples e funcional ao usuário.
