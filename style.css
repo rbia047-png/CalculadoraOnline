@@ -72,6 +72,105 @@ button:hover{
     background:#dc3545;
     color:white;
 }
+/* =========================
+   RESPONSIVIDADE
+   ========================= */
+
+/* Tablets */
+@media (max-width: 768px) {
+
+    body {
+        padding: 20px;
+    }
+
+    .calculadora {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    #resultado {
+        height: 65px;
+        font-size: 1.8rem;
+    }
+
+    button {
+        height: 60px;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+        text-align: center;
+    }
+}
+
+
+/* Celulares */
+@media (max-width: 480px) {
+
+    body {
+        padding: 10px;
+        min-height: 100vh;
+        height: auto;
+    }
+
+    .calculadora {
+        width: 100%;
+        padding: 15px;
+        border-radius: 12px;
+    }
+
+    h1 {
+        font-size: 1.4rem;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    #resultado {
+        height: 60px;
+        font-size: 1.6rem;
+        padding: 8px;
+    }
+
+    .botoes {
+        gap: 8px;
+    }
+
+    button {
+        height: 55px;
+        font-size: 1.2rem;
+    }
+}
+
+
+/* Celulares muito pequenos */
+@media (max-width: 320px) {
+
+    body {
+        padding: 5px;
+    }
+
+    .calculadora {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 1.2rem;
+    }
+
+    #resultado {
+        height: 55px;
+        font-size: 1.4rem;
+    }
+
+    .botoes {
+        gap: 5px;
+    }
+
+    button {
+        height: 48px;
+        font-size: 1rem;
+    }
+}
 
 .zero{
     grid-column:span 2;
